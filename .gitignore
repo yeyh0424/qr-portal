@@ -1,0 +1,9 @@
+# 运行时凭据（勿提交）
+auth.json
+secret.txt
+auto-token.txt
+logs/
+*.log
+.env
+# Node
+node_modules/
