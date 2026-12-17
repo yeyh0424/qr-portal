@@ -26,7 +26,7 @@ footer{margin-top:34px;color:#526777;font-size:13px;line-height:1.7}
 </style>
 <main>
 <h1>全部网站专属二维码</h1>
-<p class="note">本机现役网站共 11 个（含主站），另有新年问卷直达链接，合计 12 枚二维码。手机扫码即可直接打开对应外网入口；受保护站点的二维码已内置测试访问码，扫码自动进入。二维码在本页离线生成，不依赖外网。生成日期：2026-12-17（新增新年祝福灯墙站 newyear，视觉升级三部分同日上线）。</p>
+<p class="note">本机现役网站共 12 个（含主站），另有新年问卷直达链接，合计 13 枚二维码。手机扫码即可直接打开对应外网入口；受保护站点的二维码已内置测试访问码，扫码自动进入。二维码在本页离线生成，不依赖外网。生成日期：2026-12-18（新增贪吃蛇进化版游戏站 snake，第十二轮蛇币商店同日上线）。</p>
 <p class="warn">⚠ 标有「含测试访问码」的二维码等同于自动进入受保护测试站点的钥匙，请只分享给你允许参与测试的人。测试保护不替代网站自身登录。</p>
 <div class="grid" id="grid"></div>
 <footer>已退役站点（survey / newyear 旧问卷站 / news / newsai / preview 子域，2026-12-14 合并清理）不再生成二维码；现役 newyear 子域为 2026-12-17 上线的新年祝福灯墙站，与旧问卷站无关。所有站点共用 zzurvanaes.info 子域名，网址固定不变；电脑、网站和命名隧道需保持运行。来源清单：桌面「全部网站外网入口.html」。</footer>
@@ -2344,9 +2344,10 @@ var SITES = [
   {name:'知行聊天网站', sub:'重建模型上线 · 自有帐号密码登入', url:'https://chat.zzurvanaes.info/', prot:false, file:'chat'},
   {name:'圣诞树祝福（tree）', sub:'登入创建自己的树 · 好友免登入挂祝福 · 封存至平安夜 20:00', url:'https://tree.zzurvanaes.info/', prot:false, file:'tree'},
   {name:'智能记账站（ledger）', sub:'记账 · 票据识别 · 每月自动结算 · 上限提醒 · 自有登入', url:'https://ledger.zzurvanaes.info/', prot:false, file:'ledger'},
-  {name:'个人介绍站（about）', sub:'叶宥宏 · AI架构工程师 · 科技风深浅色 · 五语 · 14 项作品', url:'https://about.zzurvanaes.info/', prot:false, file:'about'},
+  {name:'个人介绍站（about）', sub:'叶宥宏 · AI架构工程师 · 科技风深浅色 · 五语 · 15 项作品', url:'https://about.zzurvanaes.info/', prot:false, file:'about'},
   {name:'星境塔罗（tarot）', sub:'78 牌五语 · 5 牌阵 · AI 解读 · 图鉴打卡 · 三字体动效 · OG 分享', url:'https://tarot.zzurvanaes.info/', prot:false, file:'tarot'},
-  {name:'新年祝福灯墙（newyear）', sub:'登入创建灯墙 · 好友免登入挂祝福 · 封存至 2027 跨年零点拆红包', url:'https://newyear.zzurvanaes.info/', prot:false, file:'newyear-wall'}
+  {name:'新年祝福灯墙（newyear）', sub:'登入创建灯墙 · 好友免登入挂祝福 · 封存至 2027 跨年零点拆红包', url:'https://newyear.zzurvanaes.info/', prot:false, file:'newyear-wall'},
+  {name:'贪吃蛇进化版（snake）', sub:'单文件 Canvas 游戏 · 三档地图+迷雾探索+时间回溯+基因突变+蛇币商店 · 45 成就 · 公开访问', url:'https://snake.zzurvanaes.info/', prot:false, file:'snake'}
 ];
 function drawQR(canvas, text){
   var qr = qrcode(0, 'M');
