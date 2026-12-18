@@ -8,7 +8,7 @@ const qrcode = require('./vendor/qrcode.js');
 
 const token = fs.readFileSync(path.join(__dirname, 'auto-token.txt'), 'utf8').trim();
 const url = 'https://qr.zzurvanaes.info/auto?k=' + token;
-const out = process.argv[2] || 'C:/Users/yeyhc/OneDrive/Desktop/qr站专属免登入二维码.png';
+const out = process.argv[2] || path.join(__dirname, 'qr-auto.png');
 
 const qr = qrcode(0, 'M');
 qr.addData(url);

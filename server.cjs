@@ -10,8 +10,8 @@ const crypto = require('node:crypto');
 const ROOT = __dirname;
 const PORT = Number(process.env.QR_PORT || 8796);
 const PUBLIC_ORIGIN = process.env.QR_PUBLIC_ORIGIN || 'https://qr.zzurvanaes.info';
-// 頁面來源：優先直讀桌面原件（改動即時生效），桌面不可用時回退站內快照 page.html
-const DESKTOP_SOURCE = process.env.QR_SOURCE || 'C:/Users/yeyhc/OneDrive/Desktop/全部网站专属二维码.html';
+// 頁面來源：可用 QR_SOURCE 指定外部原件（改動即時生效），默認讀站內 page.html
+const DESKTOP_SOURCE = process.env.QR_SOURCE || path.join(ROOT, 'page.html');
 function loadPage() {
   try {
     const src = fs.readFileSync(DESKTOP_SOURCE, 'utf8');
